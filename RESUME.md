@@ -17,6 +17,7 @@ Session: "Collateral for Flyers". Presentations get their own later session, "Co
 ## Since then
 - 16 Nov: board rule added to marketing-flyers s3: every flyer uses "Resident AI" at least once.
 - 17 Nov: resume deferred by Brad (busy day); nothing decided.
+- 20 Nov: map of the flyer process published (numbered groups, Brad's convention): https://claude.ai/artifact/51MR7b5C2tXjhMdbuqEhZy. "Map this workflow" proposed as a reusable skill; waiting on Brad's yes.
 
 ## Done
 - HQ Proposed Change: "B2B sounding board for marketing-copy review" (Hormozi lead; Dunford, Ehrenberg-Bass/B2B Institute, Wiebe, Walker): https://app.notion.com/p/41a77626a809819eb2adccc6daa690e2. Waiting on Brad.
@@ -33,7 +34,7 @@ Session: "Collateral for Flyers". Presentations get their own later session, "Co
 11 steps, two gates: concept -> ground brief -> brief -> copy and review (marketing-copy) -> Gate 1 copy -> image (Ideogram by hand) -> build from master HTML -> export check -> review -> Gate 2 -> file and register.
 
 ## Tomorrow: what Claude needs from Brad to draw the flyer process flow
-1. Approve, change or reject the B2B sounding board Proposed Change.
+1. DONE 20 Nov: Brad approved the B2B sounding board. Now in marketing-copy s4 (V3.2); Proposed Change marked Applied; Decisions Log entry added.
 2. The five HQ edits above: has Brad made them, or should Claude?
 3. Format and home for the flow: a visual diagram on the marketing-flyers page (recommended) or a Miro board.
 4. Who generates Ideogram images and buys 123RF licences (Brad assumed), and where licence records go.
